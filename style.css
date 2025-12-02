@@ -1,0 +1,185 @@
+:root {
+    --primary-color: #FFD700;
+    --secondary-color: #000000;
+    --accent-color: #800575;
+    --background-light: #000000;
+    --background-dark: #000000;
+    --text-dark: #000000;
+    --text-light: #FFFFFF;
+    --font-heading: 'Bebas Neue', impact,fantasy;
+    --font-body: 'Inter', sans-serif;
+}
+
+@import url('');
+
+body {
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    font-family: var(--font-body);
+}
+
+main {
+    padding-top: 80px;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: var(--font-heading);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+}
+
+.navbar-brand {
+    font-size: 2.2rem;
+    color: var(--primary-color) !important;
+    text-shadow: 2px 2px 0 var(--secondary-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-light) !important;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-color) !important;
+    transform: scale(1.05);
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--primary-color) !important;
+    text-shadow: 1px 1px 0 var(--secondary-color);
+}
+
+.btn-custom-primary {
+    background-color: var(--primary-color);
+    border: 3px solid var(--secondary-color);
+    color: var(--text-dark);
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 0.8rem 1.8rem;
+    border-radius: 8px;
+    transition: all 0.2s;
+    box-shadow: 4px 4px 0 var(--secondary-color);
+}
+
+.btn-custom-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--primary-color);
+    color: var(--text-light);
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--primary-color);
+}
+
+.card-vinyl {
+    border: 3px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    transition: box-shadow 0.3s, transform 0.3s;
+    box-shadow: 6px 6px 0 var(--secondary-color);
+}
+
+.card-vinyl:hover {
+    box-shadow: 8px 8px 0 var(--primary-color);
+    transform: translateY(-4px) rotate(-1deg);
+}
+
+.card-vinyl .card-title {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    letter-spacing: 1.5px;
+}
+
+.card-vinyl .card-text {
+    color: var(--text-light);
+}
+
+.tag-genre {
+    background-color: var(--accent-color);
+    color: var(--text-dark);
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.btn-genre-filter {
+    background-color: var(--primary-color);
+    color: var(--accent-color) !important;
+    font-weight: 800;
+    border: 3px solid var(--accent-color);
+    box-shadow: 3px 3px 0 var(--accent-color);
+}
+
+.btn-genre-filter:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color);
+    box-shadow: 3px 3px 0 var(--primary-color);
+}
+
+#hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero-golfwang.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 95vh;
+    border-bottom: 5px solid var(--secondary-color);
+}
+
+#hero h1 {
+    color: var(--primary-color);
+    text-shadow: 4px 4px 0 var(--secondary-color);
+    font-size: 5rem;
+}
+
+#hero p.lead {
+    color: var(--text-light);
+    font-weight: 600;
+    text-shadow: 1px 1px 0 var(--background-dark);
+    font-family: var(--font-heading);
+}
+
+.section-title {
+    color: var(--primary-color); /* Alterado para amarelo */
+    text-shadow: 2px 2px 0 var(--secondary-color);
+}
+
+.footer {
+    background-color: var(--background-dark);
+    border-top: 5px solid var(--primary-color);
+    color: var(--text-light);
+}
+
+@media (max-width: 992px) {
+    .navbar-brand {
+        font-size: 1.8rem;
+    }
+    #hero h1 {
+        font-size: 3.5rem !important;
+    }
+    .btn-custom-primary {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    main {
+        padding-top: 90px;
+    }
+    #hero h1 {
+        font-size: 2.5rem !important;
+        text-shadow: 3px 3px 0 var(--secondary-color);
+    }
+    #hero p.lead {
+        font-size: 1.1rem;
+    }
+    .card-vinyl {
+        margin-bottom: 2rem;
+    }
+}
